@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Black Han Sans', sans-serif;
+  --font-jua: 'Jua', sans-serif;
+  --font-body: 'Noto Sans KR', sans-serif;
+
+  --color-navy: #080C38;
+  --color-navy-mid: #0D1450;
+  --color-navy-light: #1A2070;
+  --color-pink: #FF3EB5;
+  --color-pink-light: #FF80CF;
+  --color-yellow: #FFE033;
+  --color-sky: #4DBAFF;
+  --color-cream: #EDE8D8;
+  --color-white: #FFFFFF;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #080C38;
+  color: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+::-webkit-scrollbar { width: 0; background: transparent; }
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.star {
+  animation: twinkle ease-in-out infinite;
+}
+
+.float-anim {
+  animation: float 3s ease-in-out infinite;
+}
+
+.retro-text-shadow {
+  text-shadow:
+    4px 4px 0px rgba(0,0,0,0.5),
+    0 0 30px rgba(255,62,181,0.4);
+}
+
+.yellow-text-shadow {
+  text-shadow:
+    3px 3px 0px rgba(0,0,0,0.5),
+    0 0 20px rgba(255,224,51,0.4);
+}
+
+.win98-window {
+  border: 2px solid #888;
+  box-shadow:
+    inset -1px -1px 0 #444,
+    inset 1px 1px 0 #ddd,
+    3px 3px 0 rgba(0,0,0,0.5);
+}
+
+.win98-titlebar {
+  background: linear-gradient(90deg, #1a52c4, #4a86e8);
+}
+
+.starburst {
+  clip-path: polygon(
+    50% 0%, 61% 35%, 98% 35%, 68% 57%,
+    79% 91%, 50% 70%, 21% 91%, 32% 57%,
+    2% 35%, 39% 35%
+  );
+}
+
+.speech-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -16px;
+  left: 24px;
+  border-width: 16px 12px 0;
+  border-style: solid;
+  border-color: #FF3EB5 transparent transparent;
+}
+
+.pink-glow {
+  box-shadow: 0 0 24px rgba(255,62,181,0.5), 0 0 48px rgba(255,62,181,0.2);
+}
+
+.yellow-glow {
+  box-shadow: 0 0 20px rgba(255,224,51,0.6), 0 0 40px rgba(255,224,51,0.3);
+}

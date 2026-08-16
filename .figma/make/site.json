@@ -1,0 +1,10 @@
+{
+  "description": "Connect with new people in a relaxed environment where conversation takes center stage, minimizing social anxiety and enhancing communication.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
